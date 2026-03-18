@@ -1,0 +1,11 @@
+name: dash
+description: A Bash-inspired shell interpreter implemented in Dart.
+version: 0.1.0
+environment:
+  sdk: ^3.9.0
+
+executables:
+  dash: dash
+
+dev_dependencies:
+  test: 1.26.2
